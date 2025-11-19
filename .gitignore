@@ -1,0 +1,62 @@
+# Java class files
+*.class
+
+# Log files
+*.log
+logs/
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Maven
+/target/
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+build/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# NetBeans
+nbproject/private/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Generated sources and build outputs
+generated-sources/
+generated-test-sources/
+
+# OS-specific
+ehthumbs.db
+Icon?
+
+# Docker
+*.tar
+
+# Misc
+coverage/
+reports/
