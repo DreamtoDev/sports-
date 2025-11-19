@@ -60,3 +60,9 @@ Icon?
 # Misc
 coverage/
 reports/
+ 
+# Application properties (local / sensitive)
+application.properties
+# Common locations
+src/main/resources/application.properties
+target/classes/application.properties
